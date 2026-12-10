@@ -1,0 +1,32 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Dataset files
+data/raw/
+data/processed/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
