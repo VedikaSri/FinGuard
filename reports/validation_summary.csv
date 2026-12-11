@@ -1,0 +1,8 @@
+rule,failed_rows
+missing_sender,0
+missing_receiver,0
+invalid_amount,0
+invalid_step,0
+invalid_type,0
+invalid_label,0
+negative_balance,0

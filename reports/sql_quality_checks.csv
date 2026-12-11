@@ -1,0 +1,11 @@
+check,failed_rows
+missing_sender,0
+missing_receiver,0
+negative_amount,0
+invalid_step,0
+invalid_type,0
+invalid_label,0
+negative_balance,0
+zero_amount (warning),16
+duplicate_record_id,0
+extra_exact_duplicates,0

@@ -1,0 +1,4 @@
+metric,percentage,definition
+completeness,100.0,non-null cells in the 11 original columns
+validity,100.0,rows passing every validation rule
+uniqueness,100.0,rows that are not extra exact copies
